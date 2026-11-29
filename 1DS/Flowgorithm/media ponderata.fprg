@@ -1,0 +1,36 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.0">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="Paolo"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2024-05-23 08:15:08 "/>
+        <attribute name="created" value="UGFvbG87UEFPTE9JNzsyMDI0LTA1LTE3OyIwMzo0Njo0NCAiOzIyMTE="/>
+        <attribute name="edited" value="UGFvbG87UEFPTE9JNzsyMDI0LTA1LTIzOyIwODoxNTowOCAiOzI7MjMxOA=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="v1, v2, v3, v4, v5, somV, medP, p1, p2, p3, p4, p5, somP, Mv, mv" type="Real" array="False" size=""/>
+            <output expression="&quot;inserisci 5 voti e assegna ad ognuno di essi un peso&quot;" newline="True"/>
+            <input variable="v1"/>
+            <output expression="&quot;ora inserisci il peso del voto&quot;" newline="True"/>
+            <input variable="p1"/>
+            <input variable="v2"/>
+            <output expression="&quot;ora inserisci il peso del voto&quot;" newline="True"/>
+            <input variable="p2"/>
+            <input variable="v3"/>
+            <output expression="&quot;ora inserisci il peso del voto&quot;" newline="True"/>
+            <input variable="p3"/>
+            <input variable="v4"/>
+            <output expression="&quot;ora inserisci il peso del voto&quot;" newline="True"/>
+            <input variable="p4"/>
+            <input variable="v5"/>
+            <output expression="&quot;ora inserisci il peso del voto&quot;" newline="True"/>
+            <input variable="p5"/>
+            <assign variable="somP" expression="p1+p2+p3+p4+p5"/>
+            <assign variable="medP" expression="((v1*p1)+(v2*p2)+(v3*p3)+(v4*p4)+(v5*v5)) / somP"/>
+            <output expression="&quot;la media  ponderata dei voti &#232; di: &quot; &amp; medP" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

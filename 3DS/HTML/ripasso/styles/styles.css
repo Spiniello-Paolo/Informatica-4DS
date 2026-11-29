@@ -1,0 +1,234 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-style: italic;
+
+}
+
+.intestazione {
+    background-color: blue;
+    color: white;
+    
+    text-align: center;
+    padding-top: 30px;
+    padding-bottom: 30px;
+
+}
+
+.navbar {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding-top: 10px;
+    padding-bottom: 10px;
+
+}
+
+.navbar a {
+    text-decoration: none;
+    color: white;
+    padding: 10px;
+
+}
+
+.sez-benvenuto {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+    text-align: left;
+    border: 2px, solid;
+    padding-top: 25px;
+    border-radius: 10%;
+
+}
+
+.services {
+    padding-top: 15px;
+    padding-bottom: 10px;
+}
+
+.services h2 {
+    padding-bottom: 10px;
+
+}
+
+.services li {
+    padding: 2.5px;
+    text-decoration: none;
+
+}
+
+.title-paragraph {
+    color: black;
+    padding-bottom: 15px;
+
+}
+
+.title-paragraph h2 {
+    padding-bottom: 15px;
+
+}
+
+.title-paragraph p {
+    padding-top: 5px;
+    padding-bottom: 5px;
+
+}
+
+.sez-benvenuto img {
+    width: 30%;
+
+}
+
+.pie {
+    background-color: blue;
+    color: white;
+    padding: 5px;
+    text-align: center;
+
+}
+
+.about {
+    background-color: white;
+    text-align: left;
+    padding-top: 25px;
+
+}
+
+.description {
+    text-align: center;
+    padding-bottom: 30px;
+
+}
+
+.description h2 {
+    padding-bottom: 15px;
+}
+
+.description p {
+    padding-top: 5px;
+    padding-bottom: 5px;
+
+}
+
+.members img {
+    width: 50px
+
+}
+
+/* ...existing code... */
+
+/* ABOUT page: mantiene gli stessi padding/metriche della home,
+   capo centrato, dipendenti in una riga sotto */
+.about {
+    background-color: white;
+    text-align: left;
+    padding-top: 25px;   /* stesso padding usato su sez-benvenuto */
+    padding-bottom: 25px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.descpription { /* corregge il typo presente in about.html */
+    text-align: center;   /* titolo/descrizione centrati come nella home */
+    padding-bottom: 30px;
+}
+
+/* layout del team:
+   - mostra il titolo del capo e la sua immagine centrata
+   - nasconde i titoli dei dipendenti (se non desideri nasconderli dimmelo)
+   - mette le immagini dei dipendenti in una riga centrata sotto */
+.members {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding-top: 25px; /* stesso "respiro" della pagina principale */
+    gap: 12px;
+}
+
+/* mostra solo il primo h5 (titolo del capo), nasconde gli altri h5 */
+.members h5:first-of-type {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: normal;
+}
+.members h5:not(:first-of-type) {
+    display: none;
+}
+
+/* immagine del capo: più grande e centrata */
+.members img:first-of-type {
+    width: 180px;
+    max-width: 40%;
+    display: block;
+    margin: 0 auto 20px;
+    border-radius: 6px;
+}
+
+/* immagini dei dipendenti: tutte in una riga, dimensione coerente */
+.members img:not(:first-of-type) {
+    width: 80px;
+    height: auto;
+    display: inline-block;
+    margin: 0 10px;
+    vertical-align: middle;
+    border-radius: 4px;
+}
+
+/* quando le immagini dei dipendenti sono molte, lasciano andare la linea
+   successiva ma restano centrate */
+.members {
+    /* text-align serve a centrare la riga di inline-block delle immagini */
+    text-align: center;
+}
+
+/* CONTACT page: usa gli stessi padding della home e layout pulito */
+.contact {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-top: 25px;   /* stesso padding usato su sez-benvenuto */
+    padding-bottom: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    text-align: left;
+}
+
+/* sezione info e form mantengono spazio coerente */
+.contact-info,
+.form {
+    width: 100%;
+}
+
+/* lista dei link e spazi coerenti come altrove */
+.contact-info ul {
+    padding-left: 18px;
+    margin-top: 10px;
+}
+.contact-info li {
+    padding: 6px 0;
+}
+
+/* form semplice, rispetta padding e spazi */
+.form form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+.form input[type="text"],
+.form input[type="email"],
+.form textarea {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+/* piccolo fix: mantieni consistenza per immagini generiche membro */
+.members img {
+    box-sizing: border-box;
+}
+
+/* ...existing code... */
