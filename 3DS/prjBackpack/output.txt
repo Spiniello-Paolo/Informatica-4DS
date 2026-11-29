@@ -1,0 +1,16 @@
+Oggetti presenti nel magazzino
+- Oggetto{nome='Computer', peso=3, valore=500}
+- Oggetto{nome='Telefono', peso=1, valore=300}
+- Oggetto{nome='Monitor', peso=4, valore=400}
+- Oggetto{nome='Tastiera', peso=1, valore=50}
+- Oggetto{nome='Libro', peso=2, valore=20}
+
+Capacità massima dello zaino: 5
+
+Risultato Atteso con Algoritmo Enumerativo: 
+Zaino {capacita=5, pesoTotale=5, valoreTotale=850, oggetti=[Computer, Telefono, Tastiera]}
+
+Gli oggetti inseriti nello zaino sono:
+- Computer
+- Telefono
+- Tastiera

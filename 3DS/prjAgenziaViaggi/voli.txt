@@ -1,0 +1,8 @@
+Milano | Tokyo | 89900 | 180
+Roma | Parigi | 12500 | 220
+Milano | Madrid | 34700 | 150
+Venezia | Berlino | 19900 | 130
+Roma | Dubai | 67800 | 2
+Milano | Londra | 28400 | 300
+Torino | Parigi | 15600 | 1
+Roma | Istanbul | 22100 | 200

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/Informatica-4DS.iml" filepath="$PROJECT_DIR$/.idea/Informatica-4DS.iml" />
+      <module fileurl="file://$PROJECT_DIR$/3DS/PrjLife/PrjLife.iml" filepath="$PROJECT_DIR$/3DS/PrjLife/PrjLife.iml" />
+      <module fileurl="file://$PROJECT_DIR$/3DS/PrjMatrici/PrjMatrici.iml" filepath="$PROJECT_DIR$/3DS/PrjMatrici/PrjMatrici.iml" />
+      <module fileurl="file://$PROJECT_DIR$/3DS/prjAgenziaViaggi/prjAgenziaViaggi.iml" filepath="$PROJECT_DIR$/3DS/prjAgenziaViaggi/prjAgenziaViaggi.iml" />
+      <module fileurl="file://$PROJECT_DIR$/3DS/prjArrayManipulation/prjArrayManipulation.iml" filepath="$PROJECT_DIR$/3DS/prjArrayManipulation/prjArrayManipulation.iml" />
+      <module fileurl="file://$PROJECT_DIR$/3DS/prjAssociazione/prjAssociazione.iml" filepath="$PROJECT_DIR$/3DS/prjAssociazione/prjAssociazione.iml" />
+      <module fileurl="file://$PROJECT_DIR$/4DS/prjAssociazioneIrpina/prjAssociazioneIrpina.iml" filepath="$PROJECT_DIR$/4DS/prjAssociazioneIrpina/prjAssociazioneIrpina.iml" />
+      <module fileurl="file://$PROJECT_DIR$/3DS/prjBackpack/prjBackpack.iml" filepath="$PROJECT_DIR$/3DS/prjBackpack/prjBackpack.iml" />
+      <module fileurl="file://$PROJECT_DIR$/3DS/prjBancoMensa/prjBancoMensa.iml" filepath="$PROJECT_DIR$/3DS/prjBancoMensa/prjBancoMensa.iml" />
+      <module fileurl="file://$PROJECT_DIR$/3DS/prjBibliotecaEccezioni/prjBibliotecaEccezioni.iml" filepath="$PROJECT_DIR$/3DS/prjBibliotecaEccezioni/prjBibliotecaEccezioni.iml" />
+      <module fileurl="file://$PROJECT_DIR$/3DS/prjCampoMinato/prjCampoMinato.iml" filepath="$PROJECT_DIR$/3DS/prjCampoMinato/prjCampoMinato.iml" />
+      <module fileurl="file://$PROJECT_DIR$/4DS/prjCentroSportivo/prjCentroSportivo.iml" filepath="$PROJECT_DIR$/4DS/prjCentroSportivo/prjCentroSportivo.iml" />
+      <module fileurl="file://$PROJECT_DIR$/3DS/prjCifrarioDiCesare/prjCifrarioDiCesare.iml" filepath="$PROJECT_DIR$/3DS/prjCifrarioDiCesare/prjCifrarioDiCesare.iml" />
+      <module fileurl="file://$PROJECT_DIR$/3DS/prjCifrarioVignere/prjCifrarioVignere.iml" filepath="$PROJECT_DIR$/3DS/prjCifrarioVignere/prjCifrarioVignere.iml" />
+      <module fileurl="file://$PROJECT_DIR$/3DS/prjClasseScolastica/prjClasseScolastica.iml" filepath="$PROJECT_DIR$/3DS/prjClasseScolastica/prjClasseScolastica.iml" />
+      <module fileurl="file://$PROJECT_DIR$/3DS/prjCompitoPrimo/prjCompitoPrimo.iml" filepath="$PROJECT_DIR$/3DS/prjCompitoPrimo/prjCompitoPrimo.iml" />
+      <module fileurl="file://$PROJECT_DIR$/3DS/prjEserciziDado/prjEserciziDado.iml" filepath="$PROJECT_DIR$/3DS/prjEserciziDado/prjEserciziDado.iml" />
+      <module fileurl="file://$PROJECT_DIR$/3DS/prjFrazione/prjFrazione.iml" filepath="$PROJECT_DIR$/3DS/prjFrazione/prjFrazione.iml" />
+      <module fileurl="file://$PROJECT_DIR$/3DS/prjGCDbinario/prjGCDbinario.iml" filepath="$PROJECT_DIR$/3DS/prjGCDbinario/prjGCDbinario.iml" />
+      <module fileurl="file://$PROJECT_DIR$/3DS/prjGestioneCandidature/prjGestioneCandidature.iml" filepath="$PROJECT_DIR$/3DS/prjGestioneCandidature/prjGestioneCandidature.iml" />
+      <module fileurl="file://$PROJECT_DIR$/3DS/prjGestioneEccezioni/prjGestioneEccezioni.iml" filepath="$PROJECT_DIR$/3DS/prjGestioneEccezioni/prjGestioneEccezioni.iml" />
+      <module fileurl="file://$PROJECT_DIR$/4DS/prjHangar/prjHangar.iml" filepath="$PROJECT_DIR$/4DS/prjHangar/prjHangar.iml" />
+      <module fileurl="file://$PROJECT_DIR$/3DS/prjHangman/prjHangman.iml" filepath="$PROJECT_DIR$/3DS/prjHangman/prjHangman.iml" />
+      <module fileurl="file://$PROJECT_DIR$/4DS/prjMorra/prjMorra.iml" filepath="$PROJECT_DIR$/4DS/prjMorra/prjMorra.iml" />
+      <module fileurl="file://$PROJECT_DIR$/3DS/prjMovePlayer/prjMovePlayer.iml" filepath="$PROJECT_DIR$/3DS/prjMovePlayer/prjMovePlayer.iml" />
+      <module fileurl="file://$PROJECT_DIR$/3DS/prjPMin/prjPMin.iml" filepath="$PROJECT_DIR$/3DS/prjPMin/prjPMin.iml" />
+      <module fileurl="file://$PROJECT_DIR$/3DS/prjParallelArray/prjParallelArray.iml" filepath="$PROJECT_DIR$/3DS/prjParallelArray/prjParallelArray.iml" />
+      <module fileurl="file://$PROJECT_DIR$/3DS/prjPlayfairCipher/prjPlayfairCipher.iml" filepath="$PROJECT_DIR$/3DS/prjPlayfairCipher/prjPlayfairCipher.iml" />
+      <module fileurl="file://$PROJECT_DIR$/3DS/prjProbabilitaDado/prjProbabilitaDado.iml" filepath="$PROJECT_DIR$/3DS/prjProbabilitaDado/prjProbabilitaDado.iml" />
+      <module fileurl="file://$PROJECT_DIR$/4DS/prjScacchiera/prjScacchiera.iml" filepath="$PROJECT_DIR$/4DS/prjScacchiera/prjScacchiera.iml" />
+      <module fileurl="file://$PROJECT_DIR$/4DS/prjSupermercato/prjSupermercato.iml" filepath="$PROJECT_DIR$/4DS/prjSupermercato/prjSupermercato.iml" />
+      <module fileurl="file://$PROJECT_DIR$/3DS/prjTTr/prjTTr.iml" filepath="$PROJECT_DIR$/3DS/prjTTr/prjTTr.iml" />
+      <module fileurl="file://$PROJECT_DIR$/3DS/prjTartaglia/prjTartaglia.iml" filepath="$PROJECT_DIR$/3DS/prjTartaglia/prjTartaglia.iml" />
+      <module fileurl="file://$PROJECT_DIR$/4DS/prjTirocini/prjTirocini.iml" filepath="$PROJECT_DIR$/4DS/prjTirocini/prjTirocini.iml" />
+      <module fileurl="file://$PROJECT_DIR$/3DS/prjTris/prjTris.iml" filepath="$PROJECT_DIR$/3DS/prjTris/prjTris.iml" />
+    </modules>
+  </component>
+</project>

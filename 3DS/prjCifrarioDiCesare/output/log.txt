@@ -1,0 +1,39 @@
+[2026-04-30T12:52:28Z] cifratura del messaggio: ''mi piace programmare...'' con shift: 4
+[2026-04-30T12:57:16Z] cifratura del messaggio: ''mi piace programmare...'' con shift: 4
+[2026-04-30T12:57Z] decifratura del messaggio: ''qm tmegi tvskveqqevi'' con shift: 4
+[2026-04-30T12:57Z] Analisi frequenze testo italiano
+[2026-04-30T12:57Z] decifratura intelligente del messaggio: ''qm tmegi tvskveqqevi'' con shift: 4
+[2026-04-30T12:58:07Z] cifratura del messaggio: ''mi piace programmare...'' con shift: 4
+[2026-04-30T12:58:08Z] decifratura del messaggio: ''qm tmegi tvskveqqevi'' con shift: 4
+[2026-04-30T12:58:08Z] Analisi frequenze testo italiano
+[2026-04-30T12:58:10Z] decifratura intelligente del messaggio: ''qm tmegi tvskveqqevi'' con shift: 4
+[2026-04-30T12:58:11Z] cifratura del messaggio: ''mi piace programmare...'' con shift: 4
+[2026-04-30T12:58:12Z] Analisi frequenze testo italiano
+[2026-04-30T12:58:12Z] decifratura del messaggio: ''qm tmegi tvskveqqevi'' con shift: 4
+[2026-04-30T12:58:13Z] cifratura del messaggio: ''mi piace programmare...'' con shift: 4
+[2026-04-30T12:58:14Z] Analisi frequenze testo italiano
+[2026-04-30T12:58:15Z] decifratura intelligente del messaggio: ''qm tmegi tvskveqqevi'' con shift: 4
+[2026-04-30T12:58:16Z] Analisi frequenze testo italiano
+[2026-04-30T12:58:17Z] cifratura del messaggio: ''mi piace programmare...'' con shift: 4
+[2026-04-30T12:58:18Z] decifratura intelligente del messaggio: ''qm tmegi tvskveqqevi'' con shift: 4
+[2026-04-30T13:13:24Z]java.io.FileNotFoundException: output\frequenze_ittaliano.txt (Impossibile trovare il file specificato)
+[2026-04-30T17:20:18Z] java.lang.StringIndexOutOfBoundsException: Range [0, 7) out of bounds for length 0
+[2026-04-30T17:20:31Z] java.lang.StringIndexOutOfBoundsException: Range [0, 7) out of bounds for length 0
+[2026-04-30T17:20:32Z] java.lang.StringIndexOutOfBoundsException: Range [0, 7) out of bounds for length 0
+[2026-04-30T17:23:39Z] java.lang.StringIndexOutOfBoundsException: Range [0, 7) out of bounds for length 0
+[2026-04-30T17:33:23Z] cifratura del messaggio: ''mi piace programmare...'' con shift: 4
+[2026-04-30T17:33:28Z] decifratura del messaggio: ''qm tmegi tvskveqqevi...'' con shift: 4
+[2026-04-30T17:33:32Z] Analisi frequenze testo italiano
+[2026-04-30T17:33:39Z] decifratura intelligente del messaggio: ''qm tmegi tvskveqqevi...'' con shift: 4
+[2026-04-30T17:34:25Z] cifratura del messaggio: ''Lo stesso argomento ...'' con shift: 4
+[2026-04-30T17:34:28Z] decifratura del messaggio: ''Ps wxiwws evksqirxs ...'' con shift: 4
+[2026-04-30T17:34:29Z] Analisi frequenze testo italiano
+[2026-04-30T17:34:40Z] decifratura intelligente del messaggio: ''Ps wxiwws evksqirxs ...'' con shift: 4
+[2026-04-30T17:35:38Z] cifratura del messaggio: ''Lo stesso argomento ...'' con shift: 4
+[2026-04-30T17:35:39Z] decifratura del messaggio: ''Ps wxiwws evksqirxs ...'' con shift: 4
+[2026-04-30T17:35:40Z] Analisi frequenze testo italiano
+[2026-04-30T17:35:43Z] decifratura intelligente del messaggio: ''Ps wxiwws evksqirxs ...'' con shift: 4
+[2026-04-30T17:36:30Z] cifratura del messaggio: ''Lo stesso argomento ...'' con shift: 4
+[2026-04-30T17:36:30Z] decifratura del messaggio: ''Ps wxiwws evksqirxs ...'' con shift: 4
+[2026-04-30T17:36:31Z] Analisi frequenze testo italiano
+[2026-04-30T17:36:33Z] decifratura intelligente del messaggio: ''Ps wxiwws evksqirxs ...'' con shift: 4

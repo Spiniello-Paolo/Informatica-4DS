@@ -1,0 +1,3 @@
+pizza;5
+lasagna;3
+verdure;8

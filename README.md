@@ -1,23 +1,18 @@
-# Informatica-4DS
-## Mark down
-Progetti di informatica della 4DS
+# Progetti scolastici di Informatica
 
-```java
-System.out.println("ciao");
-```
+Questa repository serve per raccogliere i vari progetti sviluppati durante il percorso scolastico di Informatica.
 
-```mermaid
-classDiagram
-    class Animale {
-        +String nome
-        +int eta
-        +mangia() void
-    }
-    class Cane {
-        +String razza
-        +abbaia() void
-    }
-    Animale <|-- Cane
-```
+## Linguaggi e strumenti
 
+- Java
+- IntelliJ IDEA
 
+## Organizzazione
+
+### Terza superiore - [3DS](./3DS)
+
+La cartella contiene gli esercizi e i primi progetti sviluppati durante la terza superiore, con attività dedicate alla logica, agli array, alle classi, alle eccezioni, ai file e alla modellazione di semplici sistemi.
+
+### Quarta superiore - [4DS](./4DS)
+
+La cartella raccoglie i progetti della quarta superiore. In questo periodo le attività comprendono applicazioni più strutturate, gerarchie di classi, ereditarietà, astrazione e modellazione di situazioni reali.
