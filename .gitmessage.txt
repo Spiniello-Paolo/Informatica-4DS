@@ -1,0 +1,20 @@
+# <tipo>(<ambito>): <descrizione breve>
+#
+# Tipi ammessi:
+#   feat     nuova funzionalità
+#   fix      correzione di un bug
+#   docs     documentazione
+#   style    formattazione (nessun cambio logico)
+#   refactor refactoring del codice
+#   perf     miglioramenti delle prestazioni
+#   test     aggiunta o modifica di test
+#   build    build o dipendenze
+#   ci       configurazione CI
+#   chore    manutenzione (configurazione, pulizia, ecc.)
+#   revert   annullamento di un commit
+#
+# Regole:
+# - prima riga massimo 72 caratteri
+# - descrizione in minuscolo, all'imperativo, senza punto finale
+# - ambito opzionale tra parentesi, es. feat(java): aggiungi classe Libro
+# - corpo opzionale dopo una riga vuota

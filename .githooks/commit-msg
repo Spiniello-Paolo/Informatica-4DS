@@ -1,0 +1,27 @@
+#!/bin/sh
+# Valida il messaggio di commit secondo Conventional Commits.
+
+msg_file="$1"
+first_line=$(head -n 1 "$msg_file")
+
+# Lascia passare i commit di merge generati automaticamente da Git.
+case "$first_line" in
+  Merge*|Revert*) exit 0 ;;
+esac
+
+pattern='^(feat|fix|docs|style|refactor|perf|test|build|ci|chore|revert)(\([a-z0-9._/-]+\))?!?: .+'
+
+if ! printf '%s\n' "$first_line" | grep -Eq "$pattern"; then
+  echo "Commit rifiutato: il messaggio non segue Conventional Commits." >&2
+  echo "Formato: <tipo>(<ambito>): <descrizione>" >&2
+  echo "Esempio: feat(3ds): aggiungi esercizio sulle liste" >&2
+  echo "Tipi ammessi: feat, fix, docs, style, refactor, perf, test, build, ci, chore, revert" >&2
+  exit 1
+fi
+
+if [ ${#first_line} -gt 72 ]; then
+  echo "Commit rifiutato: la prima riga supera i 72 caratteri (${#first_line})." >&2
+  exit 1
+fi
+
+exit 0

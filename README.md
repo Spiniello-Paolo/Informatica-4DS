@@ -7,6 +7,26 @@ Questa repository serve per raccogliere i vari progetti sviluppati durante il pe
 * Java
 * IntelliJ IDEA
 
+## Convenzioni per i commit
+
+I messaggi di commit seguono lo standard [Conventional Commits](https://www.conventionalcommits.org/):
+
+```text
+<tipo>(<ambito>): <descrizione breve>
+```
+
+* Tipi ammessi: `feat`, `fix`, `docs`, `style`, `refactor`, `perf`, `test`, `build`, `ci`, `chore`, `revert`
+* La descrizione va in minuscolo, all'imperativo e senza punto finale
+* La prima riga non deve superare i 72 caratteri
+* L'ambito tra parentesi è opzionale (es. `feat(java): aggiungi classe Libro`)
+
+Per attivare il template e la validazione automatica dei messaggi in locale:
+
+```bash
+git config commit.template .gitmessage.txt
+git config core.hooksPath .githooks
+```
+
 ## Organizzazione:
 
 
